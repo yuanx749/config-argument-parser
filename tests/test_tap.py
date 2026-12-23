@@ -7,6 +7,7 @@ from configargparser import tap
 class Args:
     # Help message of the first argument. Help is optional.
     a_string: str = "abc"
+
     a_float: float = 1.23  # inline comments are omitted
     # Help can span multiple lines.
     # This is another line.

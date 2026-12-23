@@ -195,6 +195,8 @@ class Args:
 args = Args()
 ```
 
+Define each argument on a single line. Blank lines and comments are fine, but docstrings, methods and multi-line values in the class are not supported. The same applies to case 1.
+
 Add these lines to the script to create CLI:
 
 ```Python
